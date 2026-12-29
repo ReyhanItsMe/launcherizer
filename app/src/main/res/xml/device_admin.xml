@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  TODO: enable only the policies the (future) lock / reboot feature needs.
+  Stub policy set only — see DeviceAdminHelper and LauncherAdminReceiver.
+-->
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <limit-password />
+        <watch-login />
+        <force-lock />
+    </uses-policies>
+</device-admin>

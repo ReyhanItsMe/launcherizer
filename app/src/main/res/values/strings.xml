@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Launcherizer</string>
+
+    <!-- Accessibility service (stub) -->
+    <string name="accessibility_service_label">Launcherizer Accessibility</string>
+    <string name="accessibility_service_description">TODO: describe why Launcherizer needs accessibility. Stub service — no event handling is implemented yet.</string>
+
+    <!-- Notification listener service (stub) -->
+    <string name="notification_listener_service_label">Launcherizer Notifications</string>
+
+    <!-- Device admin (stub) -->
+    <string name="device_admin_label">Launcherizer Device Admin</string>
+    <string name="device_admin_description">TODO: describe the device-admin policies Launcherizer needs (lock / reboot). Stub receiver — no policy is enforced yet.</string>
+</resources>

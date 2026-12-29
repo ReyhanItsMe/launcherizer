@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TODO: replace placeholder colors with the real launcher palette. -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- ic_launcher_background is defined in values/ic_launcher_background.xml -->
+</resources>
