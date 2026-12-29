@@ -23,6 +23,11 @@ launcherizer/
 ├── build.gradle.kts
 ├── settings.gradle.kts
 ├── gradle.properties
+├── gradle/wrapper/
+│   ├── gradle-wrapper.jar
+│   └── gradle-wrapper.properties
+├── gradlew
+├── gradlew.bat
 ├── keystore.properties.example
 ├── scripts/
 │   └── gen-keystore.sh
